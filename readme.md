@@ -7,9 +7,9 @@ A simple way to rickroll anyone with an unsuspecting link
 ```
 > git clone https://github.com/yousif51811/NARR.git
 ```
-### 2. Run the directory as a PHP server
+### 2. Run the directory as a local PHP server
 ```
-> php -S localhost:8000
+> php -S 127.0.0.1:8000
 ```
 -----
 ### Made with ❤️ by yousif51811
